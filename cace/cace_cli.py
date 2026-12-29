@@ -212,11 +212,11 @@ def cli():
     # Load the datasheet
     if args.datasheet:
         if parameter_manager.load_datasheet(args.datasheet):
-            sys.exit(0)
+            sys.exit(1)
     # Else search for it starting from the cwd
     else:
         if parameter_manager.find_datasheet(os.getcwd()):
-            sys.exit(0)
+            sys.exit(1)
 
     # Save the datasheet
     if args.output:
